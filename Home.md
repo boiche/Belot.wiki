@@ -6,7 +6,7 @@ Main idea is to develop a WebGL game and basic API that corresponds with custom 
 
 # Target
 
-Multiplatform client (iOS, Android, Windows)/(Mobile, Desktop). Higher priority falls to mobile platforms, since this game is overall fast-paced (average game completes within 20mins). 
+Multiplatform client (iOS, Android, Windows)/(Mobile, Desktop). Higher priority falls on mobile platforms, since this game is overall fast-paced (average game completes within 20mins). 
  
 # Intriguing game formats:
 ## FREE
