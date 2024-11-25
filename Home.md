@@ -6,7 +6,7 @@ Main idea is to develop a WebGL game and basic API that corresponds with custom 
 
 # Target
 
-Multiplatform client (iOS, Android, Windows)/(Mobile, Desktop). Currently targets only as web application. Maybe in future will be developed separate mobile application.
+Multiplatform client (iOS, Android, Windows)/(Mobile, Desktop). Higher priority falls to mobile platforms, since this game is overall fast-paced (average game completes within 20mins). 
  
 # Intriguing game formats:
 ## FREE
@@ -15,3 +15,9 @@ Multiplatform client (iOS, Android, Windows)/(Mobile, Desktop). Currently target
 ## In-game currency
 * Base mode: single game with bets (bet value may vary)
 * Tournament mode: multigame format (may vary as direct elimination or with group phase)
+## Real money bets
+* Real money deposits
+## Configurable rules
+* Cheats allowed (fake hand announcements, non-suit cards throws)
+
+* 
